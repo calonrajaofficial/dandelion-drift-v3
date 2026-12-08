@@ -1,0 +1,4 @@
+Name: Dandelion Drift
+Hook: You are a dandelion seed riding the wind, and every landing mutates you — glider wings, spiky armor, sticky roots — for the next flight.
+Core loop: In the first 30 seconds you catch a gust, spend it to climb or save it to dodge sprinklers and bees, then land on fertile soil to bloom and mutate.
+Why replay: MUTATION ATLAS: 12 mutations to collect, one per bloom; each run unlocks a new garden with a new wind map, and only a seed that blooms all 12 gardens grows the Golden Dandelion.
